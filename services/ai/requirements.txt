@@ -1,0 +1,7 @@
+mediapipe==1.1.1
+numpy==2.4.3
+opencv-contrib-python==5.0.0.93
+scikit-learn==1.9.1
+joblib==1.5.3
+fastapi==0.152.0
+uvicorn==0.34.0
